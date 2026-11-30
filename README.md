@@ -1,4 +1,4 @@
-# Where Do the Ducks Go When the Pond Freezes Over?
+# Where do the ducks go when the pond freezes over?
 Semester project of the Master in Visuelle Kommunikation at the Infoklasse. 
 
 UdK Berlin 2025/2026. 
